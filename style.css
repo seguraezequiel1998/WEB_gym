@@ -1,0 +1,210 @@
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'NewYork', sans-serif;
+  background-color: #111;
+  color: #eee;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: rgba(0,0,0,0.9);
+  z-index: 100;
+  padding: 10px 20px;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  height: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Old Car 2', sans-serif;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff0000;
+}
+
+/* Hero/Header */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: url('images/fondo_gym.jpg') center/cover no-repeat;
+}
+
+.logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.titulo {
+  font-family: 'Progress 3', sans-serif;
+  font-size: 3rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  font-family: 'Old Car 2', sans-serif;
+  font-size: 1.5rem;
+  color: #ff0000;
+}
+
+/* Contenido general */
+.contenido {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contenido h3 {
+  font-family: 'Old Car 2', sans-serif;
+  color: #ff0000;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.contenido h4 {
+  margin-top: 20px;
+  color: #fff;
+}
+
+.contenido p, .contenido li {
+  color: #eee;
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* Galerías */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 15px;
+  justify-items: center;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  cursor: pointer;
+  border: 2px solid #333;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Equipo con imagen más grande */
+.galeria.equipo img {
+  max-width: 400px;
+}
+
+/* Contacto */
+.contact-list li a {
+  color: #ff0000;
+  text-decoration: none;
+}
+
+.contact-list li a:hover {
+  text-decoration: underline;
+}
+
+/* Lightbox */
+#lightbox {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.9);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  opacity:0;
+  visibility:hidden;
+  transition: opacity 0.3s;
+  z-index: 200;
+}
+
+#lightbox.open {
+  opacity:1;
+  visibility:visible;
+}
+
+#lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+  margin-bottom: 20px;
+}
+
+#lb-caption {
+  color: #fff;
+  font-family: 'NewYork', sans-serif;
+  text-align: center;
+}
+
+#lb-close {
+  position:absolute;
+  top:20px;
+  right:30px;
+  font-size:2rem;
+  color:#fff;
+  background:none;
+  border:none;
+  cursor:pointer;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .titulo {
+    font-size: 2rem;
+  }
+  .subtitulo {
+    font-size: 1.2rem;
+  }
+  .nav-links {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+}
+
